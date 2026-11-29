@@ -234,7 +234,12 @@
             {
               "name": "100FM",
               "logo": "",
-              "url": "https://www.radio-head.co.il/station/100fm/?gad_source=1&gad_campaignid=921225014&gbraid=0AAAAADHR5ROoyqBHDzCP0zrfU6K0jpRzp&gclid=CjwKCAiAt6_YBhA7EiwAeGntHDBWYdRrM3pl4RwnCnhxphXagPxC7bxkHQ3cALXMi0cX-F21ihzi7xoCeZYQAvD_BwE"
+              "url": "https://cdn.cybercdn.live/Radios_100FM/Audio/icecast.audio"
+            },
+            {
+              "name": "96.3 Nostalgia",
+              "logo": "",
+              "url": "https://gb25.streamgates.net/radios-audio/100Nostalgia/icecast.audio"
             }
           ]
         }
