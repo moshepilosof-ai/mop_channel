@@ -274,6 +274,11 @@
               "name": "103FM",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/103FM.png",
               "url": "https://cdn.cybercdn.live/103FM/Live/icecast.audio"
+            },
+            {
+              "name": "BBC World Service",
+              "logo": "",
+              "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service"
             }
           ]
         }
