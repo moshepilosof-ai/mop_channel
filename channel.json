@@ -153,7 +153,8 @@
             {
               "name": "MovieSphere",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_moviesphere.png",
-              "url": "https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8"
+              "url": "https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8",
+              "translate": "he"
             },
             {
               "name": "MovieSphere UK",
@@ -164,12 +165,14 @@
             {
               "name": "Hallmark Movies & More",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_hallmark_movies_more.png",
-              "url": "https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709"
+              "url": "https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709",
+              "translate": "he"
             },
             {
               "name": "MyTime Movie Network (United Kingdom)",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_mytime_movie_network_united_kingdom.png",
-              "url": "https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8"
+              "url": "https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8",
+              "translate": "he"
             },
             {
               "name": "AMC Thrillers",
@@ -180,7 +183,8 @@
             {
               "name": "ScreamIN",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_screamin.png",
-              "url": "https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8"
+              "url": "https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8",
+              "translate": "he"
             },
             {
               "name": "OuterSphere",
@@ -197,22 +201,26 @@
             {
               "name": "Grjngo Western Movies",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_grjngo_western_movies.png",
-              "url": "https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8"
+              "url": "https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8",
+              "translate": "he"
             },
             {
               "name": "Cine Western (France)",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_cine_western_france.png",
-              "url": "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8"
+              "url": "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8",
+              "translate": "he"
             },
             {
               "name": "Wu Tang Collection",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_wu_tang_collection.png",
-              "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745"
+              "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745",
+              "translate": "he"
             },
             {
               "name": "CINDIE TV",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_cindie_tv.png",
-              "url": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8"
+              "url": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8",
+              "translate": "he"
             },
             {
               "name": "Gravitas Movies",
@@ -223,7 +231,8 @@
             {
               "name": "Maverick Black Cinema",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_maverick_black_cinema.png",
-              "url": "https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8"
+              "url": "https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8",
+              "translate": "he"
             }
           ]
         },
