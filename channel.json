@@ -42,6 +42,11 @@
               "name": "Kneset 99",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/kneset.jpg",
               "url": "http://stream.mcquack.net/48/index.m3u8"
+            },
+            {
+              "name": "kan edu 23",
+              "logo": "",
+              "url": "https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8?dvr=21600000"
             }
           ]
         },
