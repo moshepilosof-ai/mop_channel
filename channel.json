@@ -51,27 +51,27 @@
           "channels": [
             {
               "name": "CNN",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/cnn.jpg",
               "url": "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8"
             },
             {
               "name": "FOX",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/fox.jpg",
               "url": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8"
             },
             {
               "name": "NBC",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/nbc.jpg",
               "url": "https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001"
             },
             {
               "name": "BLOOMBERG",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/bloomberg.jpg",
               "url": "https://bloomberg.com/media-manifest/streams/us.m3u8"
             },
             {
               "name": "BBC",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/bbc.jpg",
               "url": "https://e1373czh.filmon.com/live/27.high.stream/playlist.m3u8?id=0ad5aac39bb13fbeaec04b390c69c49acb226cf2174b03808794ab4fb58f73ee1fdbf74eed6447657757344e010007e05068c6d6c800e41c3c0f0c3d8960eb49c4ca26d981efd096d733a9b5d5ed4d2b2a494cc4099fa4d59f43e6c42e37ef4d3aa3eb48737917ec891af8bcc12937e668c80c43591427c52ac379396e7c0c62728759dc9975c5029c67244385f2d9dfe766ca3f1b29cef4"
             }
           ]
@@ -160,17 +160,17 @@
           "channels": [
             {
               "name": "kan-11",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c11.jpg",
               "url": "https://n-121-6.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11_subs/live.livx/playlist.m3u8?dvr=21600000"
             },
             {
               "name": "keshet-12",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c12.jpg",
               "url": "http://stream.mcquack.net/294/index.m3u8"
             },
             {
               "name": "reshet-13",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c13.jpg",
               "url": "https://d198ztbnlup2iq.cloudfront.net/out/v1/850e31c0e6fa4d94a44d6ccd63e4b400/index.m3u8"
             }
           ]
@@ -181,17 +181,17 @@
           "channels": [
             {
               "name": "BOX - 11  כאן",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c11.jpg",
               "app": "Kan11IPBC1.KanTV"
             },
             {
               "name": "MAKO  - ערוץ 12",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c12.jpg",
               "app": "EUVXZqucqz.makoTV"
             },
             {
               "name": "+ערוץ 13",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c13.jpg",
               "app": "WnHJ5hrafY.13"
             }
           ]
@@ -228,42 +228,42 @@
             },
             {
               "name": "KAN BET",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/Kanbet.png",
               "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_BET.mp3"
             },
             {
               "name": "100FM",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/100fm.png",
               "url": "https://cdn.cybercdn.live/Radios_100FM/Audio/icecast.audio"
             },
             {
               "name": "96.3 Nostalgia",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/963fm.png",
               "url": "https://gb25.streamgates.net/radios-audio/100Nostalgia/icecast.audio"
             },
             {
               "name": "Voice of Peace",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/voiceofpeace.png",
               "url": "http://uk2-vn.mixstream.net:8004/listen.mp3"
             },
             {
               "name": "KAN 88",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/kan88.png",
               "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_88.mp3"
             },
             {
               "name": "102FM Tel Aviv",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/102tlv.png",
               "url": "https://102.livecdn.biz/102fm_aac"
             },
             {
               "name": "102FM Eilat",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/102eilat.png",
               "url": "https://cdn.cybercdn.live/Eilat_Radio/Live/icecast.audio"
             },
             {
               "name": "103FM",
-              "logo": "",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/103.png",
               "url": "https://cdn.cybercdn.live/103FM/Live/icecast.audio"
             }
           ]
