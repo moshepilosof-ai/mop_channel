@@ -51,27 +51,27 @@
           "channels": [
             {
               "name": "CNN",
-              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/cnn.jpg",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/cnn.png",
               "url": "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8"
             },
             {
               "name": "FOX",
-              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/fox.jpg",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/foxnews.png",
               "url": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8"
             },
             {
               "name": "NBC",
-              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/nbc.jpg",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/nbc.png",
               "url": "https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001"
             },
             {
               "name": "BLOOMBERG",
-              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/bloomberg.jpg",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/bloomberg.png",
               "url": "https://bloomberg.com/media-manifest/streams/us.m3u8"
             },
             {
               "name": "BBC",
-              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/bbc.jpg",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/bbcnews.jpe",
               "url": "https://e1373czh.filmon.com/live/27.high.stream/playlist.m3u8?id=0ad5aac39bb13fbeaec04b390c69c49acb226cf2174b03808794ab4fb58f73ee1fdbf74eed6447657757344e010007e05068c6d6c800e41c3c0f0c3d8960eb49c4ca26d981efd096d733a9b5d5ed4d2b2a494cc4099fa4d59f43e6c42e37ef4d3aa3eb48737917ec891af8bcc12937e668c80c43591427c52ac379396e7c0c62728759dc9975c5029c67244385f2d9dfe766ca3f1b29cef4"
             }
           ]
