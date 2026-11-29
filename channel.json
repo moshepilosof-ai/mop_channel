@@ -73,6 +73,31 @@
               "name": "BBC",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/bbcnews.jpe",
               "url": "https://e1373czh.filmon.com/live/27.high.stream/playlist.m3u8?id=0ad5aac39bb13fbeaec04b390c69c49acb226cf2174b03808794ab4fb58f73ee1fdbf74eed6447657757344e010007e05068c6d6c800e41c3c0f0c3d8960eb49c4ca26d981efd096d733a9b5d5ed4d2b2a494cc4099fa4d59f43e6c42e37ef4d3aa3eb48737917ec891af8bcc12937e668c80c43591427c52ac379396e7c0c62728759dc9975c5029c67244385f2d9dfe766ca3f1b29cef4"
+            },
+            {
+              "name": "i24NEWS English",
+              "logo": "",
+              "url": "https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8"
+            },
+            {
+              "name": "DW English",
+              "logo": "",
+              "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
+            },
+            {
+              "name": "France 24 English",
+              "logo": "",
+              "url": "https://static.france24.com/live/F24_EN_HI_HLS/live_web.m3u8"
+            },
+            {
+              "name": "TRT World",
+              "logo": "",
+              "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
+            },
+            {
+              "name": "CGTN",
+              "logo": "",
+              "url": "https://news.cgtn.com/resource/live/english/cgtn-news.m3u8"
             }
           ]
         },
