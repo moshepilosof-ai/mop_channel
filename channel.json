@@ -229,6 +229,22 @@
               "url": "https://d198ztbnlup2iq.cloudfront.net/out/v1/850e31c0e6fa4d94a44d6ccd63e4b400/index.m3u8"
             }
           ]
+        },
+        {
+          "id": "tv_cat",
+          "name": "ספורט",
+          "channels": [
+            {
+              "name": "Sport 5 (site live)",
+              "logo": "",
+              "url": "https://rgelive.akamaized.net/hls/live/2043151/radiolive/playlist.m3u8"
+            },
+            {
+              "name": "Red Bull TV",
+              "logo": "",
+              "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
+            }
+          ]
         }
       ]
     },
@@ -304,6 +320,11 @@
               "name": "BBC World Service",
               "logo": "",
               "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service"
+            },
+            {
+              "name": "Sport 5 Radio",
+              "logo": "",
+              "url": "https://rgelive.akamaized.net/hls/live/2043150/radio5/playlist.m3u8"
             }
           ]
         }
