@@ -158,7 +158,8 @@
             {
               "name": "MovieSphere UK",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_moviesphere_uk.png",
-              "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8"
+              "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8",
+              "translate": "he"
             },
             {
               "name": "Hallmark Movies & More",
@@ -173,7 +174,8 @@
             {
               "name": "AMC Thrillers",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_amc_thrillers.png",
-              "url": "https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8"
+              "url": "https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8",
+              "translate": "he"
             },
             {
               "name": "ScreamIN",
@@ -183,12 +185,14 @@
             {
               "name": "OuterSphere",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_outersphere.png",
-              "url": "https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8"
+              "url": "https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8",
+              "translate": "he"
             },
             {
               "name": "ARTFLIX Movie Classics",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_artflix_movie_classics.png",
-              "url": "https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8"
+              "url": "https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8",
+              "translate": "he"
             },
             {
               "name": "Grjngo Western Movies",
@@ -213,7 +217,8 @@
             {
               "name": "Gravitas Movies",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_gravitas_movies.png",
-              "url": "https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8"
+              "url": "https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8",
+              "translate": "he"
             },
             {
               "name": "Maverick Black Cinema",
