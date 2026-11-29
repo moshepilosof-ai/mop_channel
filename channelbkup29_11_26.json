@@ -1,0 +1,509 @@
+{
+  "categories": [
+    {
+      "id": "tv",
+      "name": "טלוויזיה",
+      "sub_categories": [
+        {
+          "id": "tv_cat",
+          "name": "ערוצים",
+          "channels": [
+            {
+              "name": "kan 11",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c11.jpg",
+              "url": "https://n-160-6.cdn.avcom-bezeq.tv/webcache/redge-il/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8?renditions&fmp4"
+            },
+            {
+              "name": "keshet 12",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c12.jpg",
+              "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/keshet_12_hevc/live.livx/playlist.m3u8?fmp4&renditions&dvr=28800000"
+            },
+            {
+              "name": "reshet 13",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c13.jpg",
+              "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/reshet_13_hevc/live.livx/playlist.m3u8?fmp4&renditions&dvr=28800000"
+            },
+            {
+              "name": "channel 14",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c14.jpg",
+              "url": "https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8"
+            },
+            {
+              "name": "channel 16",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c16.jpg",
+              "url": "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8"
+            },
+            {
+              "name": "channel 24",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c24.png",
+              "url": "https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8"
+            },
+            {
+              "name": "Kneset 99",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/kneset.jpg",
+              "url": "http://stream.mcquack.net/48/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "News",
+          "name": "חדשות",
+          "channels": [
+            {
+              "name": "CNN",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/cnn.png",
+              "url": "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8"
+            },
+            {
+              "name": "FOX",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/foxnews.png",
+              "url": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8"
+            },
+            {
+              "name": "NBC",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/nbc.png",
+              "url": "https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001"
+            },
+            {
+              "name": "BLOOMBERG",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/bloomberg.jpe",
+              "url": "https://bloomberg.com/media-manifest/streams/us.m3u8"
+            },
+            {
+              "name": "BBC",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/bbcnews.jpe",
+              "url": "https://e1373czh.filmon.com/live/27.high.stream/playlist.m3u8?id=0ad5aac39bb13fbeaec04b390c69c49acb226cf2174b03808794ab4fb58f73ee1fdbf74eed6447657757344e010007e05068c6d6c800e41c3c0f0c3d8960eb49c4ca26d981efd096d733a9b5d5ed4d2b2a494cc4099fa4d59f43e6c42e37ef4d3aa3eb48737917ec891af8bcc12937e668c80c43591427c52ac379396e7c0c62728759dc9975c5029c67244385f2d9dfe766ca3f1b29cef4"
+            },
+            {
+              "name": "i24NEWS English",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_i24news_english.png",
+              "url": "https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8"
+            },
+            {
+              "name": "DW English",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_dw_english.png",
+              "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
+            },
+            {
+              "name": "France 24 English",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_france_24_english.png",
+              "url": "https://static.france24.com/live/F24_EN_HI_HLS/live_web.m3u8"
+            },
+            {
+              "name": "TRT World",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_trt_world.png",
+              "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
+            },
+            {
+              "name": "CGTN",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_cgtn.png",
+              "url": "https://news.cgtn.com/resource/live/english/cgtn-news.m3u8"
+            },
+            {
+              "name": "CBS News 24/7",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_cbs_news_24_7.png",
+              "url": "https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8"
+            },
+            {
+              "name": "ABC News Live",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_abc_news_live.png",
+              "url": "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8"
+            },
+            {
+              "name": "Scripps News",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_scripps_news.png",
+              "url": "https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8"
+            },
+            {
+              "name": "Court TV",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_court_tv.png",
+              "url": "https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8"
+            },
+            {
+              "name": "Bloomberg Originals",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/bloomberg.jpe",
+              "url": "https://bloomberg.com/media-manifest/streams/qt.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "Movie",
+          "name": "סרטים",
+          "channels": [
+            {
+              "name": "yes ACTION",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_yes_action.png",
+              "url": "http://stream.mcquack.net/380/index.m3u8"
+            },
+            {
+              "name": "HOT",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_hot.png",
+              "url": "http://stream.mcquack.net/381/index.m3u8"
+            },
+            {
+              "name": "HOT-Z",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_hot_z.png",
+              "url": "http://stream.mcquack.net/379/index.m3u8"
+            },
+            {
+              "name": "VIVA",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_viva.png",
+              "url": "http://stream.mcquack.net/43/index.m3u8"
+            },
+            {
+              "name": "MovieSphere",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_moviesphere.png",
+              "url": "https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8"
+            },
+            {
+              "name": "MovieSphere UK",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_moviesphere_uk.png",
+              "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8"
+            },
+            {
+              "name": "Hallmark Movies & More",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_hallmark_movies_more.png",
+              "url": "https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709"
+            },
+            {
+              "name": "MyTime Movie Network (United Kingdom)",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_mytime_movie_network_united_kingdom.png",
+              "url": "https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8"
+            },
+            {
+              "name": "AMC Thrillers",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_amc_thrillers.png",
+              "url": "https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8"
+            },
+            {
+              "name": "ScreamIN",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_screamin.png",
+              "url": "https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8"
+            },
+            {
+              "name": "OuterSphere",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_outersphere.png",
+              "url": "https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8"
+            },
+            {
+              "name": "ARTFLIX Movie Classics",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_artflix_movie_classics.png",
+              "url": "https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8"
+            },
+            {
+              "name": "Grjngo Western Movies",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_grjngo_western_movies.png",
+              "url": "https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8"
+            },
+            {
+              "name": "Cine Western (France)",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_cine_western_france.png",
+              "url": "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8"
+            },
+            {
+              "name": "Wu Tang Collection",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_wu_tang_collection.png",
+              "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745"
+            },
+            {
+              "name": "CINDIE TV",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_cindie_tv.png",
+              "url": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8"
+            },
+            {
+              "name": "Gravitas Movies",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_gravitas_movies.png",
+              "url": "https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8"
+            },
+            {
+              "name": "Maverick Black Cinema",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_maverick_black_cinema.png",
+              "url": "https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "tv_cat",
+          "name": "ילדים",
+          "channels": [
+            {
+              "name": "kan edu 23",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/kanedu23.jpe",
+              "url": "https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8?dvr=21600000"
+            },
+            {
+              "name": "KAN 24",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_kan_24.png",
+              "url": "http://stream.mcquack.net/42/index.m3u8"
+            },
+            {
+              "name": "ZOOM",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_zoom.png",
+              "url": "http://stream.mcquack.net/377/index.m3u8"
+            },
+            {
+              "name": "Hop!",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_hop.png",
+              "url": "http://stream.mcquack.net/44/index.m3u8"
+            },
+            {
+              "name": "Kan Educ.",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/kanedu23.jpe",
+              "url": "http://stream.mcquack.net/378/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "tv_cat",
+          "name": "שפות",
+          "channels": [
+            {
+              "name": "KAN 33",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_kan_33.png",
+              "url": "http://89.33.29.115:8080/TeenNick/index.m3u8"
+            },
+            {
+              "name": "HALA",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_hala.png",
+              "url": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8"
+            },
+            {
+              "name": "VIVA Ins",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_viva_ins.png",
+              "url": "http://str2.iptvhd.ru:8080/viva_plus/index.m3u8"
+            },
+            {
+              "name": "channel 9",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_channel_9.png",
+              "url": "https://contact.gostreaming.tv/Con-11/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "tv_cat",
+          "name": "גיבוי ערוצים",
+          "channels": [
+            {
+              "name": "kan-11",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c11.jpg",
+              "url": "https://n-121-6.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11_subs/live.livx/playlist.m3u8?dvr=21600000"
+            },
+            {
+              "name": "keshet-12",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c12.jpg",
+              "url": "http://stream.mcquack.net/294/index.m3u8"
+            },
+            {
+              "name": "reshet-13",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/c13.jpg",
+              "url": "https://d198ztbnlup2iq.cloudfront.net/out/v1/850e31c0e6fa4d94a44d6ccd63e4b400/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "tv_cat",
+          "name": "ספורט",
+          "channels": [
+            {
+              "name": "Sport 5",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_sport_5.png",
+              "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
+            },
+            {
+              "name": "Red Bull TV",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_red_bull_tv.png",
+              "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
+            },
+            {
+              "name": "Teledeporte (RTVE)",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_teledeporte_rtve.png",
+              "url": "https://ztnr.rtve.es/ztnr/1694255.m3u8"
+            },
+            {
+              "name": "FIFA+",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_fifa.png",
+              "url": "https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8"
+            },
+            {
+              "name": "FIFA+ Women",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_fifa_women.png",
+              "url": "https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8"
+            },
+            {
+              "name": "beIN SPORTS XTRA",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_bein_sports_xtra.png",
+              "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+            },
+            {
+              "name": "Tennis Channel",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_tennis_channel.png",
+              "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8"
+            },
+            {
+              "name": "NHL Network",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_nhl_network.png",
+              "url": "https://nhl-firetv.amagi.tv/playlist.m3u8"
+            },
+            {
+              "name": "PGA Tour",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_pga_tour.png",
+              "url": "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8"
+            },
+            {
+              "name": "Rally TV",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_rally_tv.png",
+              "url": "https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8"
+            },
+            {
+              "name": "RACER International",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_racer_international.png",
+              "url": "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8"
+            },
+            {
+              "name": "FUEL TV",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_fuel_tv.png",
+              "url": "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8"
+            },
+            {
+              "name": "Eurovision Sport",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_eurovision_sport.png",
+              "url": "https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8"
+            },
+            {
+              "name": "L'Equipe",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_l_equipe.png",
+              "url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8"
+            },
+            {
+              "name": "TyC Sports",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_tyc_sports.png",
+              "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8"
+            },
+            {
+              "name": "NBC Sports NOW",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_nbc_sports_now.png",
+              "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008"
+            },
+            {
+              "name": "SportsGrid",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_sportsgrid.png",
+              "url": "https://sportsgrid-tribal.amagi.tv/playlist.m3u8"
+            },
+            {
+              "name": "talkSPORT",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_talksport.png",
+              "url": "https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8"
+            },
+            {
+              "name": "ACC Digital Network",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_acc_digital_network.png",
+              "url": "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8"
+            },
+            {
+              "name": "Pac-12 Insider",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_pac_12_insider.png",
+              "url": "https://pac12-firetv.amagi.tv/playlist.m3u8"
+            },
+            {
+              "name": "Strongman Champions League",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_strongman_champions_league.png",
+              "url": "https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8"
+            },
+            {
+              "name": "World Poker Tour UK",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_world_poker_tour_uk.png",
+              "url": "https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8"
+            },
+            {
+              "name": "Trace Sport Stars",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_trace_sport_stars.png",
+              "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat",
+      "name": "רדיו",
+      "sub_categories": [
+        {
+          "id": "cat_cat",
+          "name": "תחנות",
+          "channels": [
+            {
+              "name": "GALGLZ",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/glglz.png",
+              "url": "https://glzwizzlv.bynetcdn.com/glglz_mp3"
+            },
+            {
+              "name": "GLZ",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/glz.png",
+              "url": "https://glzwizzlv.bynetcdn.com/glz_mp3?awCollectionId=misc&awEpisodeId=glz"
+            },
+            {
+              "name": "Galey Israel",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/galisrael.png",
+              "url": "https://cdn.cybercdn.live/Galei_Israel/Live/icecast.audio"
+            },
+            {
+              "name": "Kan Gimmal",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/Kangimel.png",
+              "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_GIMMEL.mp3"
+            },
+            {
+              "name": "KAN BET",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/KanBet.png",
+              "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_BET.mp3"
+            },
+            {
+              "name": "100FM",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/100FM.png",
+              "url": "https://cdn.cybercdn.live/Radios_100FM/Audio/icecast.audio"
+            },
+            {
+              "name": "96.3 Nostalgia",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/963FM.png",
+              "url": "https://gb25.streamgates.net/radios-audio/100Nostalgia/icecast.audio"
+            },
+            {
+              "name": "Voice of Peace",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/voiceofpeace.jpe",
+              "url": "http://uk2-vn.mixstream.net:8004/listen.mp3"
+            },
+            {
+              "name": "KAN 88",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/KAN88.jpe",
+              "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_88.mp3"
+            },
+            {
+              "name": "102FM Tel Aviv",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/102TLV.png",
+              "url": "https://102.livecdn.biz/102fm_aac"
+            },
+            {
+              "name": "102FM Eilat",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/102eilat.jpe",
+              "url": "https://cdn.cybercdn.live/Eilat_Radio/Live/icecast.audio"
+            },
+            {
+              "name": "103FM",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/103FM.png",
+              "url": "https://cdn.cybercdn.live/103FM/Live/icecast.audio"
+            },
+            {
+              "name": "BBC World Service",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_bbc_world_service.png",
+              "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service"
+            },
+            {
+              "name": "Sport 5 Radio",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_sport_5_radio.png",
+              "url": "https://rgelive.akamaized.net/hls/live/2043150/radio5/playlist.m3u8"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
