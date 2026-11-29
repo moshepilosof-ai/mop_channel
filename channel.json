@@ -225,6 +225,16 @@
               "name": "Kan Gimmal",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/Kangimel.png",
               "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_GIMMEL.mp3"
+            },
+            {
+              "name": "KAN BET",
+              "logo": "",
+              "app": "playerservicies.streamtheworld.com/api/livestream-redirect"
+            },
+            {
+              "name": "100FM",
+              "logo": "",
+              "url": "https://www.radio-head.co.il/station/100fm/?gad_source=1&gad_campaignid=921225014&gbraid=0AAAAADHR5ROoyqBHDzCP0zrfU6K0jpRzp&gclid=CjwKCAiAt6_YBhA7EiwAeGntHDBWYdRrM3pl4RwnCnhxphXagPxC7bxkHQ3cALXMi0cX-F21ihzi7xoCeZYQAvD_BwE"
             }
           ]
         }
