@@ -245,6 +245,21 @@
               "name": "Voice of Peace",
               "logo": "",
               "url": "http://uk2-vn.mixstream.net:8004/listen.mp3"
+            },
+            {
+              "name": "KAN 88",
+              "logo": "",
+              "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_88.mp3"
+            },
+            {
+              "name": "102FM Tel Aviv",
+              "logo": "",
+              "url": "https://102.livecdn.biz/102fm_aac"
+            },
+            {
+              "name": "102FM Eilat",
+              "logo": "",
+              "url": "https://cdn.cybercdn.live/Eilat_Radio/Live/icecast.audio"
             }
           ]
         }
