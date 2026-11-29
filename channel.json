@@ -253,17 +253,17 @@
             },
             {
               "name": "102FM Tel Aviv",
-              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/102tlv.png",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/102TLV.png",
               "url": "https://102.livecdn.biz/102fm_aac"
             },
             {
               "name": "102FM Eilat",
-              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/102eilat.png",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/102eilat.jpe",
               "url": "https://cdn.cybercdn.live/Eilat_Radio/Live/icecast.audio"
             },
             {
               "name": "103FM",
-              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/103.png",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/103FM.png",
               "url": "https://cdn.cybercdn.live/103FM/Live/icecast.audio"
             }
           ]
