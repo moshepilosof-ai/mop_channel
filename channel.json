@@ -260,6 +260,11 @@
               "name": "102FM Eilat",
               "logo": "",
               "url": "https://cdn.cybercdn.live/Eilat_Radio/Live/icecast.audio"
+            },
+            {
+              "name": "103FM",
+              "logo": "",
+              "url": "https://cdn.cybercdn.live/103FM/Live/icecast.audio"
             }
           ]
         }
