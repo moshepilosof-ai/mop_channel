@@ -46,8 +46,8 @@
           ]
         },
         {
-          "id": "News",
-          "name": "חדשות",
+          "id": "tv_cat",
+          "name": "חדשות אנגלית",
           "channels": [
             {
               "name": "CNN",
