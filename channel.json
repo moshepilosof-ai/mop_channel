@@ -331,12 +331,6 @@
               "translate": "asr"
             },
             {
-              "name": "Smithsonian Channel",
-              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_smithsonian_channel.png",
-              "url": "https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8",
-              "translate": "asr"
-            },
-            {
               "name": "Smithsonian Channel Selects",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_smithsonian_channel_selects.png",
               "url": "https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8",
@@ -406,12 +400,6 @@
               "name": "Britain at War",
               "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_britain_at_war.png",
               "url": "https://jmp2.uk/plu-625e8cb585ef320007806caf.m3u8",
-              "translate": "asr"
-            },
-            {
-              "name": "Viasat Explore Classic",
-              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_viasat_explore_classic.png",
-              "url": "https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8",
               "translate": "asr"
             }
           ]
