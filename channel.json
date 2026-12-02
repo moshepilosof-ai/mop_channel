@@ -309,6 +309,108 @@
           ]
         },
         {
+          "id": "ScienceHistory",
+          "name": "מדע והיסטוריה",
+          "channels": [
+            {
+              "name": "Pluto TV Science",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_pluto_tv_science.png",
+              "url": "https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "Curiosity NOW",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_curiosity_now.png",
+              "url": "https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "Curiosity Channel",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_curiosity_channel.png",
+              "url": "https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "Smithsonian Channel",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_smithsonian_channel.png",
+              "url": "https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "Smithsonian Channel Selects",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_smithsonian_channel_selects.png",
+              "url": "https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "BBC Earth",
+              "logo": "",
+              "url": "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "Space Live",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_space_live.png",
+              "url": "https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "Documentary+",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_documentary.png",
+              "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "Get.factual",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_get_factual.png",
+              "url": "https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "WaterBear",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_waterbear.png",
+              "url": "https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "Pluto TV History",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_pluto_tv_history.png",
+              "url": "https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "History Hit",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_history_hit.png",
+              "url": "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "True History",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_true_history.png",
+              "url": "https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "Pluto TV Military",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_pluto_tv_military.png",
+              "url": "https://jmp2.uk/plu-5bb3fea0f711fd76340eebff.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "Britain at War",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_britain_at_war.png",
+              "url": "https://jmp2.uk/plu-625e8cb585ef320007806caf.m3u8",
+              "translate": "asr"
+            },
+            {
+              "name": "Viasat Explore Classic",
+              "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_viasat_explore_classic.png",
+              "url": "https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8",
+              "translate": "asr"
+            }
+          ]
+        },
+        {
           "id": "Movie",
           "name": "סרטים",
           "channels": [
