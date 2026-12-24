@@ -654,6 +654,42 @@
        "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_maverick_black_cinema.png",
        "url": "https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8",
        "translate": "he"
+      },
+      {
+       "name": "Pluto TV Movies",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_pluto_tv_movies.png",
+       "url": "https://jmp2.uk/plu-5c5c3b948002db3c3e0b262e.m3u8",
+       "translate": "he"
+      },
+      {
+       "name": "Pluto TV Action Movies",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_pluto_tv_action_movies.png",
+       "url": "https://jmp2.uk/plu-62ea3c2e4823db00072788ed.m3u8",
+       "translate": "he"
+      },
+      {
+       "name": "Pluto TV Comedy Movies",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_pluto_tv_comedy_movies.png",
+       "url": "https://jmp2.uk/plu-62ea3d24b8e02600071fa296.m3u8",
+       "translate": "he"
+      },
+      {
+       "name": "Pluto TV Sci-Fi",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_pluto_tv_scifi.png",
+       "url": "https://jmp2.uk/plu-5b4fc274694c027be6ed3eea.m3u8",
+       "translate": "he"
+      },
+      {
+       "name": "Runtime",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_runtime.png",
+       "url": "https://jmp2.uk/plu-6086d3f420fc8500075f8dbf.m3u8",
+       "translate": "he"
+      },
+      {
+       "name": "Classic Movies Channel",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_classic_movies_channel.png",
+       "url": "https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8",
+       "translate": "he"
       }
      ]
     },
