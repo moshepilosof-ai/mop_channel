@@ -466,6 +466,18 @@
        "name": "Stingray Naturescape",
        "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_stingray_naturescape.png",
        "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+       "name": "Love Nature HD",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_love_nature_hd.png",
+       "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
+       "translate": "asr"
+      },
+      {
+       "name": "Pluto TV Nature",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_pluto_tv_nature.png",
+       "url": "https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8",
+       "translate": "asr"
       }
      ]
     },
@@ -727,6 +739,36 @@
        "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_pbs_kids.png",
        "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
        "translate": "asr"
+      },
+      {
+       "name": "HappyKids",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_happykids.png",
+       "url": "https://dil9xdvretp0f.cloudfront.net/index.m3u8"
+      },
+      {
+       "name": "Kartoon Channel!",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_kartoon_channel.png",
+       "url": "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8"
+      },
+      {
+       "name": "Ryan and Friends",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_ryan_and_friends.png",
+       "url": "https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8"
+      },
+      {
+       "name": "Baby Shark TV",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_baby_shark_tv.png",
+       "url": "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8"
+      },
+      {
+       "name": "Caillou",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_caillou.png",
+       "url": "https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8"
+      },
+      {
+       "name": "Nick Jr. Pluto TV",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_nick_jr_pluto.png",
+       "url": "https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8"
       }
      ]
     },
