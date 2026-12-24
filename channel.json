@@ -937,6 +937,41 @@
        "name": "Trace Sport Stars",
        "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_trace_sport_stars.png",
        "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+      },
+      {
+       "name": "NFL Channel",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_nfl_channel.png",
+       "url": "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8"
+      },
+      {
+       "name": "Fubo Sports Network",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_fubo_sports.png",
+       "url": "https://dnf08l6u6uxnz.cloudfront.net/master.m3u8"
+      },
+      {
+       "name": "Stadium",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_stadium.png",
+       "url": "https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8"
+      },
+      {
+       "name": "Fight Network",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_fight_network.png",
+       "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8"
+      },
+      {
+       "name": "Bellator MMA",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_bellator_mma.png",
+       "url": "https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8"
+      },
+      {
+       "name": "DAZN Darts",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_dazn_darts.png",
+       "url": "https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8"
+      },
+      {
+       "name": "Fast&FunBox",
+       "logo": "https://raw.githubusercontent.com/moshepilosof-ai/mop_channel/main/logo_fast_funbox.png",
+       "url": "https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8"
       }
      ]
     }
